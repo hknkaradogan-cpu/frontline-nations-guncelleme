@@ -1,3 +1,3 @@
-# FRONTLINE NATIONS güncelleme dosyaları
+# SON SİPER güncelleme dosyaları
 
 Oyunun içinden indirilen hazır dosyalar. Elle değiştirme: liste imzalıdır, değişen dosya oyunda reddedilir.
