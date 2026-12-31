@@ -4,3 +4,4 @@ Ses kaynakları (hepsi CC0 1.0, ticari kullanıma açık, atıf zorunlu değil):
 - İsabet, kovan, kumaş, patlama katmanları, gök gürültüsü, rüzgâr, davul vuruşları: Kenney ses paketleri ve OpenGameArt/Freesound CC0 kayıtları
 Müzik (muzik_menu, muzik_gorev): bu oyun için bestelendi, tools/bake-music.py üretir.
 Silah sesleri tools/bake-guns.py ile hazırlanır (ses.bin + ses.json).
+Asker bağırışları (konus_tr, konus_en): Kokoro-82M ses modeliyle (Apache-2.0) üretildi, tools/ses ile işlendi. Yapay sestir.
